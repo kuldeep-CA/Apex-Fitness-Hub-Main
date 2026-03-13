@@ -29,14 +29,14 @@ export const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 text-center">
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gym-red/40 bg-gym-red/10 text-gym-red text-xs font-semibold uppercase tracking-widest mb-8"
         >
 
-        </motion.div>
+        </motion.div> */}
 
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
