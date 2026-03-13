@@ -35,8 +35,8 @@ export const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gym-red/40 bg-gym-red/10 text-gym-red text-xs font-semibold uppercase tracking-widest mb-8"
         >
-          <span className="w-1.5 h-1.5 rounded-full bg-gym-red animate-pulse-slow" />
-          Premium Fitness Center
+          {/* <span className="w-1.5 h-1.5 rounded-full bg-gym-red animate-pulse-slow" />
+          Premium Fitness Center */}
         </motion.div>
 
         <motion.h1
